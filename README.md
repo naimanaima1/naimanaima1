@@ -8,7 +8,7 @@ I've used voice-of-customer research since 2017, first to write copy and now to 
 
 | Project | What you get |
 |---|---|
-| [JARA](https://itsjara.com/?utm_source=github&utm_medium=profile-readme) | A free hair journal that shows which routines work and whether you're keeping length. |
+| [JARA](https://itsjara.com/?utm_source=github&utm_medium=profile-readme) ([how I built it](https://github.com/naimanaima1/jara)) | A free hair journal that shows which routines work and whether you're keeping length. |
 | [The Good Coil Library](https://library.thegoodcoil.com/?utm_source=github&utm_medium=profile-readme) | Look up a hair product's ingredients and see what each one does. |
 | Encore (coming soon) | Collects your clients' stories in their own words after every session. |
 
